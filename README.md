@@ -57,3 +57,15 @@ current_project: Avaykta (avaykta.app)
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ShivamxRaj&theme=tokyonight&hide_border=true&background=0d1117&ring=4ade80&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </div>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ShivamxRaj/ShivamxRaj/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamxRaj&bg_color=0d1117&color=38bdf8&line=4ade80&point=e2e8f0&area=true&hide_border=true" alt="Shivam Raj Contribution Graph" width="100%" />
+</div>
